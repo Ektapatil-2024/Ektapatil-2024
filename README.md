@@ -36,7 +36,7 @@ I’m currently focused on building production-style data engineering projects u
 ---
 
 ### 📂 Featured Projects:
-🔹 [Project 1 - Ecommerce_Intelligence_Engine]()
+🔹 [Project 1 - Ecommerce_Intelligence_Engine](https://github.com/Ektapatil-2024/Ecommerce_Intelligence_Engine)
 🔹 [Project 2 - Cost_of_living-index-by-country-mid-2024 Dashboard](https://github.com/Ektapatil-2024/Cost_of_living-index-by-country-mid-2024)  
 🔹 [Project 3 - Deep-Learning-Stock-Trend-Prediction-Web-Application-LSTM](https://github.com/Ektapatil-2024/Deep-Learning-Stock-Trend-Prediction-Web-Application-LSTM-)  
 🔹 [Project 4 - Image Classificatio with CNNs](https://github.com/Ektapatil-2024/Open-cv-CNN-)  
