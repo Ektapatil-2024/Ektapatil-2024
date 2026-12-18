@@ -36,10 +36,11 @@ I’m currently focused on building production-style data engineering projects u
 ---
 
 ### 📂 Featured Projects:
-🔹 [Project 1 - Cost_of_living-index-by-country-mid-2024 Dashboard](https://github.com/Ektapatil-2024/Cost_of_living-index-by-country-mid-2024)  
-🔹 [Project 2 - Deep-Learning-Stock-Trend-Prediction-Web-Application-LSTM](https://github.com/Ektapatil-2024/Deep-Learning-Stock-Trend-Prediction-Web-Application-LSTM-)  
-🔹 [Project 3 - Image Classificatio with CNNs](https://github.com/Ektapatil-2024/Open-cv-CNN-)  
-🔹[Project 4 - Portuguese-Bank-Marketing-ML](https://github.com/Ektapatil-2024/Portuguese-Bank-Marketing)
+🔹 [Project 1 - Ecommerce_Intelligence_Engine]()
+🔹 [Project 2 - Cost_of_living-index-by-country-mid-2024 Dashboard](https://github.com/Ektapatil-2024/Cost_of_living-index-by-country-mid-2024)  
+🔹 [Project 3 - Deep-Learning-Stock-Trend-Prediction-Web-Application-LSTM](https://github.com/Ektapatil-2024/Deep-Learning-Stock-Trend-Prediction-Web-Application-LSTM-)  
+🔹 [Project 4 - Image Classificatio with CNNs](https://github.com/Ektapatil-2024/Open-cv-CNN-)  
+🔹[Project 5 - Portuguese-Bank-Marketing-ML](https://github.com/Ektapatil-2024/Portuguese-Bank-Marketing)
 *(Check out my repositories for more!)*
 
 ---
